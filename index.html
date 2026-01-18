@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Healthcare Support</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="card">
+            <h1>🏥 Healthcare Support</h1>
+            <p class="subtitle">Helping patients & volunteers connect with NGOs</p>
+
+            <form id="supportForm">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email Address" required>
+
+                <select id="role" required>
+                    <option value="">Select Role</option>
+                    <option value="patient">Patient</option>
+                    <option value="volunteer">Volunteer</option>
+                </select>
+
+                <select id="category" required>
+                    <option value="">Issue Category</option>
+                    <option value="fever">Fever</option>
+                    <option value="appointment">Appointment</option>
+                    <option value="medicine">Medicine</option>
+                    <option value="emergency">Emergency</option>
+                </select>
+
+                <textarea id="message" placeholder="Describe your issue..." required></textarea>
+
+                <button type="submit">Submit Request</button>
+            </form>
+
+            <div id="responseBox"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
